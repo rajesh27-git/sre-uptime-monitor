@@ -1,0 +1,7 @@
+{
+  "slo_percent": 99.0,
+  "targets": [
+    {"name": "GitHub", "url": "https://github.com"},
+    {"name": "Google", "url": "https://www.google.com"}
+  ]
+}
